@@ -1,0 +1,60 @@
+#===========================================================
+# Yosys Synthesis Script
+#===========================================================
+
+# Read Liberty
+read_liberty -lib input/lib/NangateOpenCellLibrary_typical.lib
+read_liberty -lib input/lib/fakeram45_*.lib
+
+# Read RTL
+read_verilog rtl/adder.v
+read_verilog rtl/aludec.v
+read_verilog rtl/alu.v
+read_verilog rtl/controller.v
+read_verilog rtl/datapath.v
+read_verilog rtl/dmem.v
+read_verilog rtl/flopenr.v
+read_verilog rtl/flopens.v
+read_verilog rtl/flopr.v
+read_verilog rtl/magcompare2b.v
+read_verilog rtl/magcompare2c.v
+read_verilog rtl/magcompare32.v
+read_verilog rtl/maindec.v
+read_verilog rtl/mux2.v
+read_verilog rtl/mux3.v
+read_verilog rtl/mux4.v
+read_verilog rtl/mux5.v
+read_verilog rtl/mux8.v
+read_verilog rtl/regfile.v
+read_verilog rtl/riscv.v
+read_verilog rtl/rom.v
+read_verilog rtl/shifter.v
+read_verilog rtl/signext.v
+read_verilog rtl/top.v
+
+# Hierarchy check
+hierarchy -check -top riscv_top
+
+# Synthesis
+proc
+flatten
+opt -purge
+
+# Black box fakeram - TỪNG DÒNG, không dùng foreach
+blackbox fakeram45_256x32
+
+# Map behavioral memory → gates
+memory_map
+
+# Technology mapping
+techmap
+opt -purge
+dfflibmap -liberty input/lib/NangateOpenCellLibrary_typical.lib
+abc -liberty input/lib/NangateOpenCellLibrary_typical.lib
+
+# Cleanup
+opt_clean -purge
+stat
+
+# Write netlist
+write_verilog -noattr -noexpr input/riscv32i_netlist.v

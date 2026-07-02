@@ -1,0 +1,4181 @@
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13693_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.11    0.61 v reset (in)
+   0.04    0.65 ^ _12637_/ZN (INV_X1)
+   0.00    0.65 ^ _13693_/RN (DFFR_X1)
+           0.65   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.70    3.70   clock network delay (propagated)
+   0.10    3.80   clock uncertainty
+   0.00    3.80   clock reconvergence pessimism
+           3.80 ^ _13693_/CK (DFFR_X1)
+   0.43    4.23   library removal time
+           4.23   data required time
+---------------------------------------------------------
+           4.23   data required time
+          -0.65   data arrival time
+---------------------------------------------------------
+          -3.59   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13692_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.11    0.61 v reset (in)
+   0.04    0.65 ^ _12636_/ZN (INV_X1)
+   0.00    0.65 ^ _13692_/RN (DFFR_X1)
+           0.65   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13692_/CK (DFFR_X1)
+   0.43    4.22   library removal time
+           4.22   data required time
+---------------------------------------------------------
+           4.22   data required time
+          -0.65   data arrival time
+---------------------------------------------------------
+          -3.57   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13694_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.11    0.61 v reset (in)
+   0.04    0.66 ^ _12638_/ZN (INV_X1)
+   0.00    0.66 ^ _13694_/RN (DFFR_X1)
+           0.66   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13694_/CK (DFFR_X1)
+   0.43    4.22   library removal time
+           4.22   data required time
+---------------------------------------------------------
+           4.22   data required time
+          -0.66   data arrival time
+---------------------------------------------------------
+          -3.57   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13695_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.66 ^ _12639_/ZN (INV_X1)
+   0.00    0.66 ^ _13695_/RN (DFFR_X1)
+           0.66   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13695_/CK (DFFR_X1)
+   0.43    4.23   library removal time
+           4.23   data required time
+---------------------------------------------------------
+           4.23   data required time
+          -0.66   data arrival time
+---------------------------------------------------------
+          -3.57   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13696_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.66 ^ _12640_/ZN (INV_X1)
+   0.00    0.66 ^ _13696_/RN (DFFR_X1)
+           0.66   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13696_/CK (DFFR_X1)
+   0.43    4.23   library removal time
+           4.23   data required time
+---------------------------------------------------------
+           4.23   data required time
+          -0.66   data arrival time
+---------------------------------------------------------
+          -3.57   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13697_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.66 ^ _12641_/ZN (INV_X1)
+   0.00    0.66 ^ _13697_/RN (DFFR_X1)
+           0.66   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13697_/CK (DFFR_X1)
+   0.43    4.22   library removal time
+           4.22   data required time
+---------------------------------------------------------
+           4.22   data required time
+          -0.66   data arrival time
+---------------------------------------------------------
+          -3.56   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13699_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.66 ^ _12643_/ZN (INV_X1)
+   0.00    0.66 ^ _13699_/RN (DFFR_X1)
+           0.66   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.68    3.68   clock network delay (propagated)
+   0.10    3.78   clock uncertainty
+   0.00    3.78   clock reconvergence pessimism
+           3.78 ^ _13699_/CK (DFFR_X1)
+   0.43    4.22   library removal time
+           4.22   data required time
+---------------------------------------------------------
+           4.22   data required time
+          -0.66   data arrival time
+---------------------------------------------------------
+          -3.55   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13698_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.66 ^ _12642_/ZN (INV_X1)
+   0.00    0.66 ^ _13698_/RN (DFFR_X1)
+           0.66   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.68    3.68   clock network delay (propagated)
+   0.10    3.78   clock uncertainty
+   0.00    3.78   clock reconvergence pessimism
+           3.78 ^ _13698_/CK (DFFR_X1)
+   0.43    4.21   library removal time
+           4.21   data required time
+---------------------------------------------------------
+           4.21   data required time
+          -0.66   data arrival time
+---------------------------------------------------------
+          -3.55   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13700_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.67 ^ _12644_/ZN (INV_X1)
+   0.00    0.67 ^ _13700_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.62    3.62   clock network delay (propagated)
+   0.10    3.72   clock uncertainty
+   0.00    3.72   clock reconvergence pessimism
+           3.72 ^ _13700_/CK (DFFR_X1)
+   0.43    4.15   library removal time
+           4.15   data required time
+---------------------------------------------------------
+           4.15   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.48   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13701_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.12    0.62 v reset (in)
+   0.04    0.67 ^ _12645_/ZN (INV_X1)
+   0.00    0.67 ^ _13701_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.62    3.62   clock network delay (propagated)
+   0.10    3.72   clock uncertainty
+   0.00    3.72   clock reconvergence pessimism
+           3.72 ^ _13701_/CK (DFFR_X1)
+   0.43    4.15   library removal time
+           4.15   data required time
+---------------------------------------------------------
+           4.15   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.48   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13702_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _12646_/ZN (INV_X1)
+   0.00    0.67 ^ _13702_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.59    3.59   clock network delay (propagated)
+   0.10    3.69   clock uncertainty
+   0.00    3.69   clock reconvergence pessimism
+           3.69 ^ _13702_/CK (DFFR_X1)
+   0.43    4.12   library removal time
+           4.12   data required time
+---------------------------------------------------------
+           4.12   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.45   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13703_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _12647_/ZN (INV_X1)
+   0.00    0.67 ^ _13703_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.57    3.57   clock network delay (propagated)
+   0.10    3.67   clock uncertainty
+   0.00    3.67   clock reconvergence pessimism
+           3.67 ^ _13703_/CK (DFFR_X1)
+   0.43    4.09   library removal time
+           4.09   data required time
+---------------------------------------------------------
+           4.09   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.43   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13704_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _12648_/ZN (INV_X1)
+   0.00    0.67 ^ _13704_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.53    3.53   clock network delay (propagated)
+   0.10    3.63   clock uncertainty
+   0.00    3.63   clock reconvergence pessimism
+           3.63 ^ _13704_/CK (DFFR_X1)
+   0.43    4.06   library removal time
+           4.06   data required time
+---------------------------------------------------------
+           4.06   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.39   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13705_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _12649_/ZN (INV_X1)
+   0.00    0.67 ^ _13705_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.52    3.52   clock network delay (propagated)
+   0.10    3.62   clock uncertainty
+   0.00    3.62   clock reconvergence pessimism
+           3.62 ^ _13705_/CK (DFFR_X1)
+   0.43    4.04   library removal time
+           4.04   data required time
+---------------------------------------------------------
+           4.04   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.37   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13706_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _12650_/ZN (INV_X1)
+   0.00    0.67 ^ _13706_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.49    3.49   clock network delay (propagated)
+   0.10    3.59   clock uncertainty
+   0.00    3.59   clock reconvergence pessimism
+           3.59 ^ _13706_/CK (DFFR_X1)
+   0.43    4.02   library removal time
+           4.02   data required time
+---------------------------------------------------------
+           4.02   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.35   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13707_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _12651_/ZN (INV_X1)
+   0.00    0.67 ^ _13707_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.45    3.45   clock network delay (propagated)
+   0.10    3.55   clock uncertainty
+   0.00    3.55   clock reconvergence pessimism
+           3.55 ^ _13707_/CK (DFFR_X1)
+   0.43    3.98   library removal time
+           3.98   data required time
+---------------------------------------------------------
+           3.98   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.30   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _12652_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.67 ^ _06802_/ZN (INV_X1)
+   0.00    0.67 ^ _12652_/RN (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.37    3.37   clock network delay (propagated)
+   0.10    3.47   clock uncertainty
+   0.00    3.47   clock reconvergence pessimism
+           3.47 ^ _12652_/CK (DFFR_X1)
+   0.42    3.89   library removal time
+           3.89   data required time
+---------------------------------------------------------
+           3.89   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13678_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12622_/ZN (INV_X1)
+   0.00    0.68 ^ _13678_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.33    3.33   clock network delay (propagated)
+   0.10    3.43   clock uncertainty
+   0.00    3.43   clock reconvergence pessimism
+           3.43 ^ _13678_/CK (DFFR_X1)
+   0.42    3.85   library removal time
+           3.85   data required time
+---------------------------------------------------------
+           3.85   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _12653_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12589_/ZN (INV_X1)
+   0.00    0.68 ^ _12653_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.31    3.31   clock network delay (propagated)
+   0.10    3.41   clock uncertainty
+   0.00    3.41   clock reconvergence pessimism
+           3.41 ^ _12653_/CK (DFFR_X1)
+   0.42    3.84   library removal time
+           3.84   data required time
+---------------------------------------------------------
+           3.84   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.16   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13679_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12623_/ZN (INV_X1)
+   0.00    0.68 ^ _13679_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.29    3.29   clock network delay (propagated)
+   0.10    3.39   clock uncertainty
+   0.00    3.39   clock reconvergence pessimism
+           3.39 ^ _13679_/CK (DFFR_X1)
+   0.42    3.81   library removal time
+           3.81   data required time
+---------------------------------------------------------
+           3.81   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.13   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13691_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.10    0.60 v reset (in)
+   0.04    0.64 ^ _12635_/ZN (INV_X1)
+   0.00    0.64 ^ _13691_/RN (DFFR_X1)
+           0.64   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13691_/CK (DFFR_X1)
+   0.41    3.76   library removal time
+           3.76   data required time
+---------------------------------------------------------
+           3.76   data required time
+          -0.64   data arrival time
+---------------------------------------------------------
+          -3.12   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13690_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.10    0.60 v reset (in)
+   0.04    0.64 ^ _12634_/ZN (INV_X1)
+   0.00    0.64 ^ _13690_/RN (DFFR_X1)
+           0.64   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13690_/CK (DFFR_X1)
+   0.41    3.76   library removal time
+           3.76   data required time
+---------------------------------------------------------
+           3.76   data required time
+          -0.64   data arrival time
+---------------------------------------------------------
+          -3.12   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13689_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.10    0.60 v reset (in)
+   0.04    0.64 ^ _12633_/ZN (INV_X1)
+   0.00    0.64 ^ _13689_/RN (DFFR_X1)
+           0.64   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13689_/CK (DFFR_X1)
+   0.41    3.76   library removal time
+           3.76   data required time
+---------------------------------------------------------
+           3.76   data required time
+          -0.64   data arrival time
+---------------------------------------------------------
+          -3.12   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13688_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.10    0.60 v reset (in)
+   0.04    0.64 ^ _12632_/ZN (INV_X1)
+   0.00    0.64 ^ _13688_/RN (DFFR_X1)
+           0.64   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13688_/CK (DFFR_X1)
+   0.41    3.76   library removal time
+           3.76   data required time
+---------------------------------------------------------
+           3.76   data required time
+          -0.64   data arrival time
+---------------------------------------------------------
+          -3.12   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13686_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.10    0.60 v reset (in)
+   0.04    0.64 ^ _12630_/ZN (INV_X1)
+   0.00    0.64 ^ _13686_/RN (DFFR_X1)
+           0.64   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13686_/CK (DFFR_X1)
+   0.41    3.76   library removal time
+           3.76   data required time
+---------------------------------------------------------
+           3.76   data required time
+          -0.64   data arrival time
+---------------------------------------------------------
+          -3.12   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13687_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.10    0.60 v reset (in)
+   0.04    0.64 ^ _12631_/ZN (INV_X1)
+   0.00    0.64 ^ _13687_/RN (DFFR_X1)
+           0.64   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13687_/CK (DFFR_X1)
+   0.41    3.76   library removal time
+           3.76   data required time
+---------------------------------------------------------
+           3.76   data required time
+          -0.64   data arrival time
+---------------------------------------------------------
+          -3.12   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13680_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12624_/ZN (INV_X1)
+   0.00    0.68 ^ _13680_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.26    3.26   clock network delay (propagated)
+   0.10    3.36   clock uncertainty
+   0.00    3.36   clock reconvergence pessimism
+           3.36 ^ _13680_/CK (DFFR_X1)
+   0.42    3.78   library removal time
+           3.78   data required time
+---------------------------------------------------------
+           3.78   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.10   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13685_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12629_/ZN (INV_X1)
+   0.00    0.68 ^ _13685_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13685_/CK (DFFR_X1)
+   0.42    3.77   library removal time
+           3.77   data required time
+---------------------------------------------------------
+           3.77   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.09   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13684_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12628_/ZN (INV_X1)
+   0.00    0.68 ^ _13684_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.25    3.25   clock network delay (propagated)
+   0.10    3.35   clock uncertainty
+   0.00    3.35   clock reconvergence pessimism
+           3.35 ^ _13684_/CK (DFFR_X1)
+   0.42    3.77   library removal time
+           3.77   data required time
+---------------------------------------------------------
+           3.77   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.09   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13681_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12625_/ZN (INV_X1)
+   0.00    0.68 ^ _13681_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.21    3.21   clock network delay (propagated)
+   0.10    3.31   clock uncertainty
+   0.00    3.31   clock reconvergence pessimism
+           3.31 ^ _13681_/CK (DFFR_X1)
+   0.42    3.73   library removal time
+           3.73   data required time
+---------------------------------------------------------
+           3.73   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.06   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13682_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12626_/ZN (INV_X1)
+   0.00    0.68 ^ _13682_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.20    3.20   clock network delay (propagated)
+   0.10    3.30   clock uncertainty
+   0.00    3.30   clock reconvergence pessimism
+           3.30 ^ _13682_/CK (DFFR_X1)
+   0.42    3.72   library removal time
+           3.72   data required time
+---------------------------------------------------------
+           3.72   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.04   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13683_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.13    0.63 v reset (in)
+   0.04    0.68 ^ _12627_/ZN (INV_X1)
+   0.00    0.68 ^ _13683_/RN (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.19    3.19   clock network delay (propagated)
+   0.10    3.29   clock uncertainty
+   0.00    3.29   clock reconvergence pessimism
+           3.29 ^ _13683_/CK (DFFR_X1)
+   0.42    3.71   library removal time
+           3.71   data required time
+---------------------------------------------------------
+           3.71   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.03   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12797_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _11113_/ZN (AOI22_X1)
+   0.05    0.65 ^ _11114_/ZN (OAI21_X1)
+   0.04    0.69 v _11134_/ZN (AOI21_X1)
+   0.04    0.73 ^ _11587_/ZN (AOI21_X1)
+   0.00    0.73 ^ _12797_/D (DFF_X1)
+           0.73   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12797_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.73   data arrival time
+---------------------------------------------------------
+          -3.27   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12861_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _11113_/ZN (AOI22_X1)
+   0.05    0.65 ^ _11114_/ZN (OAI21_X1)
+   0.04    0.69 v _11134_/ZN (AOI21_X1)
+   0.04    0.73 ^ _11661_/ZN (AOI21_X1)
+   0.00    0.73 ^ _12861_/D (DFF_X1)
+           0.73   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12861_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.73   data arrival time
+---------------------------------------------------------
+          -3.27   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12893_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _11113_/ZN (AOI22_X1)
+   0.05    0.65 ^ _11114_/ZN (OAI21_X1)
+   0.04    0.69 v _11134_/ZN (AOI21_X1)
+   0.04    0.73 ^ _11702_/ZN (AOI21_X1)
+   0.00    0.73 ^ _12893_/D (DFF_X1)
+           0.73   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12893_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.73   data arrival time
+---------------------------------------------------------
+          -3.27   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12787_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _10779_/ZN (AOI22_X1)
+   0.03    0.63 ^ _10780_/ZN (OAI21_X1)
+   0.04    0.67 v _10806_/ZN (AOI21_X1)
+   0.04    0.71 ^ _11576_/ZN (AOI21_X1)
+   0.00    0.71 ^ _12787_/D (DFF_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _12787_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.26   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12851_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _10779_/ZN (AOI22_X1)
+   0.03    0.63 ^ _10780_/ZN (OAI21_X1)
+   0.04    0.67 v _10806_/ZN (AOI21_X1)
+   0.04    0.71 ^ _11650_/ZN (AOI21_X1)
+   0.00    0.71 ^ _12851_/D (DFF_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _12851_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.26   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12883_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _10779_/ZN (AOI22_X1)
+   0.03    0.63 ^ _10780_/ZN (OAI21_X1)
+   0.04    0.67 v _10806_/ZN (AOI21_X1)
+   0.04    0.71 ^ _11691_/ZN (AOI21_X1)
+   0.00    0.71 ^ _12883_/D (DFF_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _12883_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.26   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12847_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _10603_/ZN (AOI22_X1)
+   0.03    0.63 ^ _10604_/ZN (OAI21_X1)
+   0.04    0.67 v _10607_/ZN (AOI21_X1)
+   0.04    0.71 ^ _11645_/ZN (AOI21_X1)
+   0.00    0.71 ^ _12847_/D (DFF_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _12847_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.25   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12879_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _10603_/ZN (AOI22_X1)
+   0.03    0.63 ^ _10604_/ZN (OAI21_X1)
+   0.04    0.67 v _10607_/ZN (AOI21_X1)
+   0.04    0.71 ^ _11686_/ZN (AOI21_X1)
+   0.00    0.71 ^ _12879_/D (DFF_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _12879_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.25   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12783_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.05    0.58 ^ _10601_/ZN (NOR2_X1)
+   0.02    0.60 v _10603_/ZN (AOI22_X1)
+   0.03    0.63 ^ _10604_/ZN (OAI21_X1)
+   0.04    0.67 v _10607_/ZN (AOI21_X1)
+   0.04    0.71 ^ _11571_/ZN (AOI21_X1)
+   0.00    0.71 ^ _12783_/D (DFF_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _12783_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.25   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13335_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12171_/Z (MUX2_X1)
+   0.00    0.78 ^ _13335_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13335_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.23   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13338_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12174_/Z (MUX2_X1)
+   0.00    0.78 ^ _13338_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13338_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.23   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13175_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _11996_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12005_/Z (MUX2_X1)
+   0.00    0.79 ^ _13175_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13175_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.23   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13271_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12095_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12104_/Z (MUX2_X1)
+   0.00    0.78 ^ _13271_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13271_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13399_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12228_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12237_/Z (MUX2_X1)
+   0.00    0.79 ^ _13399_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13399_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13405_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12228_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12243_/Z (MUX2_X1)
+   0.00    0.79 ^ _13405_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13405_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13023_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.12    0.70 v _11827_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11844_/Z (MUX2_X1)
+   0.00    0.79 ^ _13023_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13023_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13277_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12095_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12110_/Z (MUX2_X1)
+   0.00    0.78 ^ _13277_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13277_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13303_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12138_/Z (MUX2_X1)
+   0.00    0.79 ^ _13303_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13303_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13402_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12228_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12240_/Z (MUX2_X1)
+   0.00    0.79 ^ _13402_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13402_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13018_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.12    0.70 v _11827_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11839_/Z (MUX2_X1)
+   0.00    0.79 ^ _13018_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13018_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13306_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12141_/Z (MUX2_X1)
+   0.00    0.79 ^ _13306_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13306_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13028_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.12    0.70 v _11827_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11849_/Z (MUX2_X1)
+   0.00    0.79 ^ _13028_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13028_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13015_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.12    0.70 v _11827_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11836_/Z (MUX2_X1)
+   0.00    0.79 ^ _13015_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13015_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13309_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12144_/Z (MUX2_X1)
+   0.00    0.79 ^ _13309_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13309_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13370_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12207_/Z (MUX2_X1)
+   0.00    0.79 ^ _13370_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13370_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13367_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12204_/Z (MUX2_X1)
+   0.00    0.79 ^ _13367_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13367_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13021_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.12    0.70 v _11827_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11842_/Z (MUX2_X1)
+   0.00    0.79 ^ _13021_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13021_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13146_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.12    0.70 v _11961_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11973_/Z (MUX2_X1)
+   0.00    0.79 ^ _13146_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13146_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13156_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.12    0.70 v _11961_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11983_/Z (MUX2_X1)
+   0.00    0.79 ^ _13156_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13156_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13207_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12029_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12038_/Z (MUX2_X1)
+   0.00    0.79 ^ _13207_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13207_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13373_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12210_/Z (MUX2_X1)
+   0.00    0.79 ^ _13373_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13373_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13151_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.12    0.70 v _11961_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11978_/Z (MUX2_X1)
+   0.00    0.79 ^ _13151_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13151_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13274_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12095_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12107_/Z (MUX2_X1)
+   0.00    0.78 ^ _13274_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13274_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13143_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.12    0.70 v _11961_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11970_/Z (MUX2_X1)
+   0.00    0.79 ^ _13143_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13143_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13178_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _11996_/ZN (NOR2_X1)
+   0.08    0.78 ^ _12008_/Z (MUX2_X1)
+   0.00    0.78 ^ _13178_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13178_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[18] (input port clocked by clk)
+Endpoint: _13694_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[18] (in)
+   0.02    0.53 ^ _10177_/ZN (AOI22_X1)
+   0.02    0.55 v _10178_/ZN (OAI21_X1)
+   0.03    0.58 ^ _10439_/Z (XOR2_X1)
+   0.01    0.59 v _10440_/ZN (INV_X1)
+   0.04    0.63 ^ _11071_/ZN (XNOR2_X1)
+   0.04    0.67 ^ _12542_/Z (MUX2_X1)
+   0.00    0.67 ^ _13694_/D (DFFR_X1)
+           0.67   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13694_/CK (DFFR_X1)
+   0.09    3.89   library hold time
+           3.89   data required time
+---------------------------------------------------------
+           3.89   data required time
+          -0.67   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13305_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12140_/Z (MUX2_X1)
+   0.00    0.79 ^ _13305_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13305_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.22   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _12986_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.13    0.71 v _11794_/ZN (NOR2_X1)
+   0.09    0.80 ^ _11806_/Z (MUX2_X1)
+   0.00    0.80 ^ _12986_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _12986_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _12983_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.13    0.71 v _11794_/ZN (NOR2_X1)
+   0.09    0.80 ^ _11803_/Z (MUX2_X1)
+   0.00    0.80 ^ _12983_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _12983_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13149_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.12    0.70 v _11961_/ZN (NOR2_X1)
+   0.10    0.80 ^ _11976_/Z (MUX2_X1)
+   0.00    0.80 ^ _13149_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13149_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _12991_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.13    0.71 v _11794_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11811_/Z (MUX2_X1)
+   0.00    0.79 ^ _12991_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _12991_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _12996_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.13    0.71 v _11794_/ZN (NOR2_X1)
+   0.09    0.79 ^ _11816_/Z (MUX2_X1)
+   0.00    0.79 ^ _12996_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _12996_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13295_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12130_/Z (MUX2_X1)
+   0.00    0.79 ^ _13295_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13295_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13348_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.08    0.78 ^ _12184_/Z (MUX2_X1)
+   0.00    0.78 ^ _13348_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13348_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[19] (input port clocked by clk)
+Endpoint: _12795_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[19] (in)
+   0.02    0.53 ^ _10165_/ZN (NAND3_X1)
+   0.03    0.56 v _10169_/ZN (AOI21_X1)
+   0.03    0.59 ^ _11041_/Z (XOR2_X1)
+   0.05    0.64 ^ _11042_/ZN (XNOR2_X1)
+   0.02    0.66 v _11045_/ZN (OAI21_X1)
+   0.06    0.72 ^ _11068_/ZN (OAI22_X1)
+   0.05    0.77 ^ _11584_/Z (MUX2_X1)
+   0.00    0.77 ^ _12795_/D (DFF_X1)
+           0.77   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _12795_/CK (DFF_X1)
+   0.11    3.98   library hold time
+           3.98   data required time
+---------------------------------------------------------
+           3.98   data required time
+          -0.77   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13327_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12163_/Z (MUX2_X1)
+   0.00    0.79 ^ _13327_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13327_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13359_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12196_/Z (MUX2_X1)
+   0.00    0.79 ^ _13359_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13359_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[19] (input port clocked by clk)
+Endpoint: _12859_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[19] (in)
+   0.02    0.53 ^ _10165_/ZN (NAND3_X1)
+   0.03    0.56 v _10169_/ZN (AOI21_X1)
+   0.03    0.59 ^ _11041_/Z (XOR2_X1)
+   0.05    0.64 ^ _11042_/ZN (XNOR2_X1)
+   0.02    0.66 v _11045_/ZN (OAI21_X1)
+   0.06    0.72 ^ _11068_/ZN (OAI22_X1)
+   0.05    0.77 ^ _11658_/Z (MUX2_X1)
+   0.00    0.77 ^ _12859_/D (DFF_X1)
+           0.77   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _12859_/CK (DFF_X1)
+   0.11    3.98   library hold time
+           3.98   data required time
+---------------------------------------------------------
+           3.98   data required time
+          -0.77   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[19] (input port clocked by clk)
+Endpoint: _13695_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[19] (in)
+   0.02    0.53 ^ _10165_/ZN (NAND3_X1)
+   0.03    0.56 v _10169_/ZN (AOI21_X1)
+   0.03    0.59 ^ _11041_/Z (XOR2_X1)
+   0.05    0.64 ^ _11042_/ZN (XNOR2_X1)
+   0.04    0.68 ^ _12543_/Z (MUX2_X1)
+   0.00    0.68 ^ _13695_/D (DFFR_X1)
+           0.68   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13695_/CK (DFFR_X1)
+   0.09    3.89   library hold time
+           3.89   data required time
+---------------------------------------------------------
+           3.89   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13239_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.12    0.71 v _12062_/ZN (NOR2_X1)
+   0.09    0.80 ^ _12071_/Z (MUX2_X1)
+   0.00    0.80 ^ _13239_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13239_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13210_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12029_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12041_/Z (MUX2_X1)
+   0.00    0.79 ^ _13210_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13210_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13188_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _11996_/ZN (NOR2_X1)
+   0.08    0.78 ^ _12018_/Z (MUX2_X1)
+   0.00    0.78 ^ _13188_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13188_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[19] (input port clocked by clk)
+Endpoint: _12891_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[19] (in)
+   0.02    0.53 ^ _10165_/ZN (NAND3_X1)
+   0.03    0.56 v _10169_/ZN (AOI21_X1)
+   0.03    0.59 ^ _11041_/Z (XOR2_X1)
+   0.05    0.64 ^ _11042_/ZN (XNOR2_X1)
+   0.02    0.66 v _11045_/ZN (OAI21_X1)
+   0.06    0.72 ^ _11068_/ZN (OAI22_X1)
+   0.05    0.77 ^ _11699_/Z (MUX2_X1)
+   0.00    0.77 ^ _12891_/D (DFF_X1)
+           0.77   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.76    3.76   clock network delay (propagated)
+   0.10    3.86   clock uncertainty
+   0.00    3.86   clock reconvergence pessimism
+           3.86 ^ _12891_/CK (DFF_X1)
+   0.11    3.97   library hold time
+           3.97   data required time
+---------------------------------------------------------
+           3.97   data required time
+          -0.77   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13316_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12151_/Z (MUX2_X1)
+   0.00    0.79 ^ _13316_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13316_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.21   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13311_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12129_/ZN (NOR2_X1)
+   0.08    0.79 ^ _12146_/Z (MUX2_X1)
+   0.00    0.79 ^ _13311_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13311_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[18] (input port clocked by clk)
+Endpoint: _12796_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[18] (in)
+   0.02    0.53 ^ _10177_/ZN (AOI22_X1)
+   0.02    0.55 v _10178_/ZN (OAI21_X1)
+   0.03    0.58 ^ _10439_/Z (XOR2_X1)
+   0.01    0.59 v _10440_/ZN (INV_X1)
+   0.04    0.63 ^ _11071_/ZN (XNOR2_X1)
+   0.02    0.65 v _11074_/ZN (OAI21_X1)
+   0.05    0.70 ^ _11100_/ZN (OAI22_X1)
+   0.04    0.74 ^ _11585_/Z (MUX2_X1)
+   0.00    0.74 ^ _12796_/D (DFF_X1)
+           0.74   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.74    3.74   clock network delay (propagated)
+   0.10    3.84   clock uncertainty
+   0.00    3.84   clock reconvergence pessimism
+           3.84 ^ _12796_/CK (DFF_X1)
+   0.11    3.95   library hold time
+           3.95   data required time
+---------------------------------------------------------
+           3.95   data required time
+          -0.74   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[18] (input port clocked by clk)
+Endpoint: _12892_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[18] (in)
+   0.02    0.53 ^ _10177_/ZN (AOI22_X1)
+   0.02    0.55 v _10178_/ZN (OAI21_X1)
+   0.03    0.58 ^ _10439_/Z (XOR2_X1)
+   0.01    0.59 v _10440_/ZN (INV_X1)
+   0.04    0.63 ^ _11071_/ZN (XNOR2_X1)
+   0.02    0.65 v _11074_/ZN (OAI21_X1)
+   0.05    0.70 ^ _11100_/ZN (OAI22_X1)
+   0.04    0.74 ^ _11700_/Z (MUX2_X1)
+   0.00    0.74 ^ _12892_/D (DFF_X1)
+           0.74   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.74    3.74   clock network delay (propagated)
+   0.10    3.84   clock uncertainty
+   0.00    3.84   clock reconvergence pessimism
+           3.84 ^ _12892_/CK (DFF_X1)
+   0.11    3.95   library hold time
+           3.95   data required time
+---------------------------------------------------------
+           3.95   data required time
+          -0.74   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[18] (input port clocked by clk)
+Endpoint: _12860_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.01    0.51 v instr[18] (in)
+   0.02    0.53 ^ _10177_/ZN (AOI22_X1)
+   0.02    0.55 v _10178_/ZN (OAI21_X1)
+   0.03    0.58 ^ _10439_/Z (XOR2_X1)
+   0.01    0.59 v _10440_/ZN (INV_X1)
+   0.04    0.63 ^ _11071_/ZN (XNOR2_X1)
+   0.02    0.65 v _11074_/ZN (OAI21_X1)
+   0.05    0.70 ^ _11100_/ZN (OAI22_X1)
+   0.04    0.74 ^ _11659_/Z (MUX2_X1)
+   0.00    0.74 ^ _12860_/D (DFF_X1)
+           0.74   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.74    3.74   clock network delay (propagated)
+   0.10    3.84   clock uncertainty
+   0.00    3.84   clock reconvergence pessimism
+           3.84 ^ _12860_/CK (DFF_X1)
+   0.11    3.95   library hold time
+           3.95   data required time
+---------------------------------------------------------
+           3.95   data required time
+          -0.74   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13242_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.12    0.71 v _12062_/ZN (NOR2_X1)
+   0.09    0.80 ^ _12074_/Z (MUX2_X1)
+   0.00    0.80 ^ _13242_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13242_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _12826_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.03    0.57 v _09704_/ZN (OAI21_X1)
+   0.14    0.71 v _11610_/ZN (AND3_X1)
+   0.09    0.80 ^ _11622_/Z (MUX2_X1)
+   0.00    0.80 ^ _12826_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12826_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13343_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12179_/Z (MUX2_X1)
+   0.00    0.79 ^ _13343_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13343_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13220_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12029_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12051_/Z (MUX2_X1)
+   0.00    0.79 ^ _13220_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13220_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13119_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.13    0.71 v _11928_/ZN (NOR2_X1)
+   0.09    0.81 ^ _11945_/Z (MUX2_X1)
+   0.00    0.81 ^ _13119_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13119_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13114_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.13    0.71 v _11928_/ZN (NOR2_X1)
+   0.10    0.81 ^ _11940_/Z (MUX2_X1)
+   0.00    0.81 ^ _13114_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13114_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13183_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _11996_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12013_/Z (MUX2_X1)
+   0.00    0.79 ^ _13183_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13183_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13111_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.13    0.71 v _11928_/ZN (NOR2_X1)
+   0.10    0.81 ^ _11937_/Z (MUX2_X1)
+   0.00    0.81 ^ _13111_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13111_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _12829_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.03    0.57 v _09704_/ZN (OAI21_X1)
+   0.14    0.71 v _11610_/ZN (AND3_X1)
+   0.09    0.80 ^ _11625_/Z (MUX2_X1)
+   0.00    0.80 ^ _12829_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12829_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13215_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12029_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12046_/Z (MUX2_X1)
+   0.00    0.79 ^ _13215_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13215_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _13124_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11861_/ZN (NAND2_X1)
+   0.13    0.71 v _11928_/ZN (NOR2_X1)
+   0.10    0.81 ^ _11950_/Z (MUX2_X1)
+   0.00    0.81 ^ _13124_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.80    3.80   clock network delay (propagated)
+   0.10    3.90   clock uncertainty
+   0.00    3.90   clock reconvergence pessimism
+           3.90 ^ _13124_/CK (DFF_X1)
+   0.11    4.01   library hold time
+           4.01   data required time
+---------------------------------------------------------
+           4.01   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _12823_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.03    0.57 v _09704_/ZN (OAI21_X1)
+   0.14    0.71 v _11610_/ZN (AND3_X1)
+   0.09    0.80 ^ _11619_/Z (MUX2_X1)
+   0.00    0.80 ^ _12823_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12823_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13247_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.12    0.71 v _12062_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12079_/Z (MUX2_X1)
+   0.00    0.79 ^ _13247_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13247_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13345_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12181_/Z (MUX2_X1)
+   0.00    0.79 ^ _13345_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _13345_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13279_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12095_/ZN (NOR2_X1)
+   0.10    0.80 ^ _12112_/Z (MUX2_X1)
+   0.00    0.80 ^ _13279_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13279_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.20   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13212_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12029_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12043_/Z (MUX2_X1)
+   0.00    0.79 ^ _13212_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _13212_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13180_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _11996_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12010_/Z (MUX2_X1)
+   0.00    0.79 ^ _13180_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _13180_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13401_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12228_/ZN (NOR2_X1)
+   0.11    0.81 ^ _12239_/Z (MUX2_X1)
+   0.00    0.81 ^ _13401_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13401_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[2] (input port clocked by clk)
+Endpoint: dmem.dmem2 (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.02    0.52 ^ instr[2] (in)
+   0.02    0.54 v _06873_/ZN (NAND2_X1)
+   0.02    0.57 ^ _06875_/ZN (NAND3_X1)
+   0.02    0.59 v _06956_/ZN (NOR4_X1)
+   0.09    0.68 ^ _09659_/ZN (NAND2_X1)
+   0.04    0.71 v _12586_/ZN (NOR3_X1)
+   0.00    0.71 v dmem.dmem2/we_in (fakeram45_256x32)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ dmem.dmem2/clk (fakeram45_256x32)
+   0.05    3.90   library hold time
+           3.90   data required time
+---------------------------------------------------------
+           3.90   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13391_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12228_/ZN (NOR2_X1)
+   0.11    0.81 ^ _12229_/Z (MUX2_X1)
+   0.00    0.81 ^ _13391_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _13391_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13244_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.12    0.71 v _12062_/ZN (NOR2_X1)
+   0.09    0.79 ^ _12076_/Z (MUX2_X1)
+   0.00    0.79 ^ _13244_/D (DFF_X1)
+           0.79   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13244_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.79   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13375_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.10    0.80 ^ _12212_/Z (MUX2_X1)
+   0.00    0.80 ^ _13375_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13375_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12890_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.09    0.62 v _10602_/ZN (OR2_X1)
+   0.04    0.66 ^ _11015_/ZN (OAI22_X1)
+   0.02    0.68 v _11016_/ZN (AOI21_X1)
+   0.08    0.76 ^ _11038_/ZN (OAI22_X1)
+   0.05    0.81 ^ _11698_/Z (MUX2_X1)
+   0.00    0.81 ^ _12890_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12890_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12794_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.09    0.62 v _10602_/ZN (OR2_X1)
+   0.04    0.66 ^ _11015_/ZN (OAI22_X1)
+   0.02    0.68 v _11016_/ZN (AOI21_X1)
+   0.08    0.76 ^ _11038_/ZN (OAI22_X1)
+   0.05    0.81 ^ _11583_/Z (MUX2_X1)
+   0.00    0.81 ^ _12794_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12794_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12858_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.09    0.62 v _10602_/ZN (OR2_X1)
+   0.04    0.66 ^ _11015_/ZN (OAI22_X1)
+   0.02    0.68 v _11016_/ZN (AOI21_X1)
+   0.08    0.76 ^ _11038_/ZN (OAI22_X1)
+   0.05    0.81 ^ _11657_/Z (MUX2_X1)
+   0.00    0.81 ^ _12858_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12858_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12855_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.09    0.62 v _10602_/ZN (OR2_X1)
+   0.04    0.66 ^ _10932_/ZN (OAI22_X1)
+   0.02    0.68 v _10933_/ZN (AOI21_X1)
+   0.08    0.76 ^ _10940_/ZN (OAI22_X1)
+   0.05    0.81 ^ _11654_/Z (MUX2_X1)
+   0.00    0.81 ^ _12855_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12855_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _12831_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.03    0.57 v _09704_/ZN (OAI21_X1)
+   0.14    0.71 v _11610_/ZN (AND3_X1)
+   0.09    0.80 ^ _11627_/Z (MUX2_X1)
+   0.00    0.80 ^ _12831_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _12831_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12791_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.09    0.62 v _10602_/ZN (OR2_X1)
+   0.04    0.66 ^ _10932_/ZN (OAI22_X1)
+   0.02    0.68 v _10933_/ZN (AOI21_X1)
+   0.08    0.76 ^ _10940_/ZN (OAI22_X1)
+   0.05    0.81 ^ _11580_/Z (MUX2_X1)
+   0.00    0.81 ^ _12791_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12791_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12887_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.09    0.62 v _10602_/ZN (OR2_X1)
+   0.04    0.66 ^ _10932_/ZN (OAI22_X1)
+   0.02    0.68 v _10933_/ZN (AOI21_X1)
+   0.08    0.76 ^ _10940_/ZN (OAI22_X1)
+   0.05    0.81 ^ _11695_/Z (MUX2_X1)
+   0.00    0.81 ^ _12887_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.79    3.79   clock network delay (propagated)
+   0.10    3.89   clock uncertainty
+   0.00    3.89   clock reconvergence pessimism
+           3.89 ^ _12887_/CK (DFF_X1)
+   0.11    4.00   library hold time
+           4.00   data required time
+---------------------------------------------------------
+           4.00   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13377_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.10    0.80 ^ _12214_/Z (MUX2_X1)
+   0.00    0.80 ^ _13377_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _13377_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12863_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.03    0.56 ^ _09856_/ZN (AOI22_X1)
+   0.02    0.58 v _09857_/ZN (OAI21_X1)
+   0.02    0.60 ^ _10453_/ZN (NAND2_X1)
+   0.02    0.62 v _10516_/ZN (OAI21_X1)
+   0.03    0.65 ^ _11167_/ZN (XNOR2_X1)
+   0.02    0.67 v _11170_/ZN (OAI21_X1)
+   0.09    0.76 ^ _11171_/ZN (OAI21_X1)
+   0.05    0.80 ^ _11663_/Z (MUX2_X1)
+   0.00    0.80 ^ _12863_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _12863_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13276_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _11995_/ZN (NAND2_X1)
+   0.11    0.70 v _12095_/ZN (NOR2_X1)
+   0.10    0.80 ^ _12109_/Z (MUX2_X1)
+   0.00    0.80 ^ _13276_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _13276_/CK (DFF_X1)
+   0.11    3.98   library hold time
+           3.98   data required time
+---------------------------------------------------------
+           3.98   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12799_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.03    0.56 ^ _09856_/ZN (AOI22_X1)
+   0.02    0.58 v _09857_/ZN (OAI21_X1)
+   0.02    0.60 ^ _10453_/ZN (NAND2_X1)
+   0.02    0.62 v _10516_/ZN (OAI21_X1)
+   0.03    0.65 ^ _11167_/ZN (XNOR2_X1)
+   0.02    0.67 v _11170_/ZN (OAI21_X1)
+   0.09    0.76 ^ _11171_/ZN (OAI21_X1)
+   0.05    0.80 ^ _11589_/Z (MUX2_X1)
+   0.00    0.80 ^ _12799_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _12799_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[14] (input port clocked by clk)
+Endpoint: _12895_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 v input external delay
+   0.03    0.53 v instr[14] (in)
+   0.03    0.56 ^ _09856_/ZN (AOI22_X1)
+   0.02    0.58 v _09857_/ZN (OAI21_X1)
+   0.02    0.60 ^ _10453_/ZN (NAND2_X1)
+   0.02    0.62 v _10516_/ZN (OAI21_X1)
+   0.03    0.65 ^ _11167_/ZN (XNOR2_X1)
+   0.02    0.67 v _11170_/ZN (OAI21_X1)
+   0.09    0.76 ^ _11171_/ZN (OAI21_X1)
+   0.05    0.80 ^ _11704_/Z (MUX2_X1)
+   0.00    0.80 ^ _12895_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _12895_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[18] (input port clocked by clk)
+Endpoint: _13696_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.02    0.52 ^ instr[18] (in)
+   0.02    0.53 v _10177_/ZN (AOI22_X1)
+   0.03    0.56 ^ _10178_/ZN (OAI21_X1)
+   0.02    0.58 v _10437_/ZN (NAND2_X1)
+   0.02    0.60 ^ _10438_/ZN (INV_X1)
+   0.03    0.62 v _10525_/ZN (OAI33_X1)
+   0.04    0.66 ^ _11034_/Z (XOR2_X1)
+   0.04    0.70 ^ _12544_/Z (MUX2_X1)
+   0.00    0.70 ^ _13696_/D (DFFR_X1)
+           0.70   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.69    3.69   clock network delay (propagated)
+   0.10    3.79   clock uncertainty
+   0.00    3.79   clock reconvergence pessimism
+           3.79 ^ _13696_/CK (DFFR_X1)
+   0.09    3.89   library hold time
+           3.89   data required time
+---------------------------------------------------------
+           3.89   data required time
+          -0.70   data arrival time
+---------------------------------------------------------
+          -3.19   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13372_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12195_/ZN (NOR2_X1)
+   0.10    0.80 ^ _12209_/Z (MUX2_X1)
+   0.00    0.80 ^ _13372_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _13372_/CK (DFF_X1)
+   0.11    3.98   library hold time
+           3.98   data required time
+---------------------------------------------------------
+           3.98   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13407_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.12    0.70 v _12228_/ZN (NOR2_X1)
+   0.10    0.81 ^ _12245_/Z (MUX2_X1)
+   0.00    0.81 ^ _13407_/D (DFF_X1)
+           0.81   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.78    3.78   clock network delay (propagated)
+   0.10    3.88   clock uncertainty
+   0.00    3.88   clock reconvergence pessimism
+           3.88 ^ _13407_/CK (DFF_X1)
+   0.11    3.99   library hold time
+           3.99   data required time
+---------------------------------------------------------
+           3.99   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13341_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12177_/Z (MUX2_X1)
+   0.00    0.78 ^ _13341_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.76    3.76   clock network delay (propagated)
+   0.10    3.86   clock uncertainty
+   0.00    3.86   clock reconvergence pessimism
+           3.86 ^ _13341_/CK (DFF_X1)
+   0.11    3.97   library hold time
+           3.97   data required time
+---------------------------------------------------------
+           3.97   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13337_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.09    0.78 ^ _12173_/Z (MUX2_X1)
+   0.00    0.78 ^ _13337_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.76    3.76   clock network delay (propagated)
+   0.10    3.86   clock uncertainty
+   0.00    3.86   clock reconvergence pessimism
+           3.86 ^ _13337_/CK (DFF_X1)
+   0.11    3.97   library hold time
+           3.97   data required time
+---------------------------------------------------------
+           3.97   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: instr[16] (input port clocked by clk)
+Endpoint: _13693_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.01    0.51 ^ instr[16] (in)
+   0.03    0.54 v _06885_/ZN (AOI21_X1)
+   0.06    0.59 ^ _10190_/ZN (OAI21_X1)
+   0.04    0.63 ^ _10445_/ZN (AND2_X1)
+   0.01    0.64 v _10519_/ZN (NOR2_X1)
+   0.03    0.68 ^ _11103_/ZN (XNOR2_X1)
+   0.04    0.71 ^ _12541_/Z (MUX2_X1)
+   0.00    0.71 ^ _13693_/D (DFFR_X1)
+           0.71   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.70    3.70   clock network delay (propagated)
+   0.10    3.80   clock uncertainty
+   0.00    3.80   clock reconvergence pessimism
+           3.80 ^ _13693_/CK (DFFR_X1)
+   0.09    3.90   library hold time
+           3.90   data required time
+---------------------------------------------------------
+           3.90   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: instr[10] (input port clocked by clk)
+Endpoint: _13344_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[10] (in)
+   0.02    0.56 v _11994_/ZN (NOR3_X1)
+   0.03    0.59 ^ _12128_/ZN (NAND2_X1)
+   0.11    0.70 v _12162_/ZN (NOR2_X1)
+   0.08    0.78 ^ _12180_/Z (MUX2_X1)
+   0.00    0.78 ^ _13344_/D (DFF_X1)
+           0.78   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.75    3.75   clock network delay (propagated)
+   0.10    3.85   clock uncertainty
+   0.00    3.85   clock reconvergence pessimism
+           3.85 ^ _13344_/CK (DFF_X1)
+   0.11    3.96   library hold time
+           3.96   data required time
+---------------------------------------------------------
+           3.96   data required time
+          -0.78   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
+Startpoint: instr[11] (input port clocked by clk)
+Endpoint: _12989_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.50    0.50 ^ input external delay
+   0.04    0.54 ^ instr[11] (in)
+   0.02    0.56 v _11725_/ZN (NOR3_X1)
+   0.02    0.58 ^ _11727_/ZN (NAND2_X1)
+   0.13    0.71 v _11794_/ZN (NOR2_X1)
+   0.09    0.80 ^ _11809_/Z (MUX2_X1)
+   0.00    0.80 ^ _12989_/D (DFF_X1)
+           0.80   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   3.77    3.77   clock network delay (propagated)
+   0.10    3.87   clock uncertainty
+   0.00    3.87   clock reconvergence pessimism
+           3.87 ^ _12989_/CK (DFF_X1)
+   0.11    3.98   library hold time
+           3.98   data required time
+---------------------------------------------------------
+           3.98   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+          -3.18   slack (VIOLATED)
+
+
